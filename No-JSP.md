@@ -3,7 +3,7 @@
 2. 去除server.xml中<Listener className="org.apache.catalina.core.JasperListener"/>的配置语句；
 3. 去除web.xml中jsp的servlet配置。
 
-servlet如下：
+${CATALINA_HOME}/conf/web.xml中去除jsp的servlet配置如下：
 
     <servlet>
         <servlet-name>jsp</servlet-name>
