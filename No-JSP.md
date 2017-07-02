@@ -1,6 +1,6 @@
 ### Tomcat 7:
 1. 删除含有ecj、el、jasper和jsp-api字样的jar；
-2. 去除server.xml中<Listener className="org.apache.catalina.core.JasperListener"/>的配置语句；
+2. 去除server.xml中`<Listener className="org.apache.catalina.core.JasperListener"/>`的配置语句；
 3. 去除web.xml中jsp的servlet配置。
 
 ${CATALINA_HOME}/conf/web.xml中去除jsp的servlet配置如下：
